@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Work</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: #2b1808;
+        font-family: Imprima;
+      }
+
+      .top-bar {
+        background: #2b1808;
+        height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 24px;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+
+      .pill-left {
+        background: #f3f2d8;
+        color: #2b1808;
+        border-radius: 12px;
+        padding: 8px 14px;
+        font-weight: 700;
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        width: auto;
+        box-shadow: 0 2px 0 rgba(0, 0, 0, 0.08) inset;
+        margin-left: 20px;
+        font-size: 16px;
+      }
+
+      .home-icon {
+        background: #f3f2d8;
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        color: #2b1808;
+        margin-right: 20px;
+      }
+
+      .home-icon img {
+        width: 20px;
+        height: 20px;
+        display: block;
+      }
+
+      .projects-page {
+        padding: 0 28px;
+        background: #2b1808;
+      }
+
+      .projects-box {
+        background: #f8ecd2;
+        border: 3px solid #2b1808;
+        border-radius: 18px;
+        padding: 32px;
+        margin: 0 12px;
+        height: 520px;
+      }
+
+      .projects-scroll {
+        display: flex;
+        gap: 80px;
+        padding: 18px 20px;
+        overflow-x: auto;
+        overflow-y: hidden;
+      }
+
+      .projects-scroll {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .project-link {
+        text-decoration: none;
+        display: block;
+        flex: 0 0 auto;
+        width: 300px;
+        height: 420px;
+        border-radius: 20px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .project-card {
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+      }
+
+      .project-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35);
+      }
+
+      .caption {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+        color: #f3f2d8;
+        font-weight: 800;
+        font-size: 22px;
+        text-align: center;
+        letter-spacing: 0.6px;
+      }
+
+      .page-gap {
+        height: 40px;
+      }
+
+      @media (max-width: 760px) {
+        .projects-box {
+          height: auto;
+          padding: 20px;
+        }
+        .projects-scroll {
+          gap: 20px;
+        }
+        .project-link {
+          width: 260px;
+          height: 360px;
+        }
+        .caption {
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="top-bar">
+      <div class="pill-left">Projects</div>
+
+      <div class="home-icon">
+        <a href=file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/homepage.html title="Home">
+          <img
+            src="C:/Users/Yuutika Hudaale/Downloads/3574480-200.png"
+            alt="home icon"
+          />
+        </a>
+      </div>
+    </div>
+
+    <div class="projects-page">
+      <div class="projects-box">
+        <div class="projects-scroll">
+          <!-- ADVERTISING -->
+          <a
+            class="project-link"
+            href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/advertising.html"
+            title="Advertising"
+          >
+            <div
+              class="project-card"
+              style="
+                background-image: url('C:/Users/Yuutika Hudaale/Desktop/portfolio content/airpods ad/Apple Ad.png');
+              "
+            >
+              <div class="caption">ADVERTISING</div>
+            </div>
+          </a>
+
+          <!-- POSTERS FOR A MOVIE -->
+          <a
+            class="project-link"
+            href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/posters.html"
+            title="Posters"
+          >
+            <div
+              class="project-card"
+              style="
+                background-image: url('C:/Users/Yuutika Hudaale/Desktop/portfolio content/imaging posters/poster 3.png');
+              "
+            >
+              <div class="caption">POSTER-MAKING</div>
+            </div>
+          </a>
+
+          <!-- PHOTOGRAPHY -->
+          <a
+            class="project-link"
+            href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/photography.html"
+            title="Photography"
+          >
+            <div
+              class="project-card"
+              style="
+                background-image: url('C:/Users/Yuutika Hudaale/Desktop/portfolio content/photography/IMG_4803.jpg');
+              "
+            >
+              <div class="caption">PHOTOGRAPHY</div>
+            </div>
+          </a>
+
+          <!-- FASHION STYLING -->
+          <a
+            class="project-link"
+            href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/fashion.html"
+            title="Fashion Styling"
+          >
+            <div
+              class="project-card"
+              style="
+                background-image: url('C:/Users/Yuutika Hudaale/Desktop/portfolio content/redesigning sridevi outfits/gold.png');
+              "
+            >
+              <div class="caption">FASHION STYLING</div>
+            </div>
+          </a>
+
+          <!-- MARKETING -->
+          <a
+            class="project-link"
+            href="file:///C:/Users/Yuutika%20Hudaale/Desktop/web_designing/portfolio%20website/marketing.html"
+            title="Marketing"
+          >
+            <div
+              class="project-card"
+              style="
+                background-image: url('C:/Users/Yuutika Hudaale/Desktop/portfolio content/marketing/jalaram/3.jpg');
+              "
+            >
+              <div class="caption">MARKETING</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-gap"></div>
+  </body>
+</html>
